@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>News - Simpson Knower</title>
+    <title>News - Springfield Vision</title>
     <link rel="stylesheet" href="/static/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -55,72 +55,27 @@
 
     <!-- News Content -->
     <main class="news-container">
-        <article class="news-item">
-            <span class="news-date">December 2025</span>
-            <h3>🎉 Simpson Knower Launches!</h3>
-            <p>
-                We're excited to announce the launch of Simpson Knower - an AI-powered 
-                character recognition system that can identify your favorite Simpsons characters! 
-                Upload any image and watch our neural network work its magic. Homer approved! 🍩
-            </p>
-        </article>
-
-        <article class="news-item">
-            <span class="news-date">Season 36</span>
-            <h3>📺 The Simpsons Continues Strong!</h3>
-            <p>
-                The Simpsons continues to entertain audiences worldwide with Season 36! 
-                The show remains the longest-running American animated series and sitcom, 
-                proving that Springfield never gets old. New episodes air on FOX!
-            </p>
-        </article>
-
-        <article class="news-item">
-            <span class="news-date">Fun Fact</span>
-            <h3>🎂 35+ Years of Yellow!</h3>
-            <p>
-                Did you know? The Simpsons first appeared as shorts on The Tracey Ullman Show 
-                in 1987, and the first full episode aired on December 17, 1989. That's over 
-                35 years of "D'oh!" moments, Bart's pranks, and Homer's love for Duff beer!
-            </p>
-        </article>
-
-        <article class="news-item">
-            <span class="news-date">AI Update</span>
-            <h3>🧠 Deep Learning Gets Smarter!</h3>
-            <p>
-                Our AI model continues to learn! We've trained it on thousands of Simpsons 
-                images to recognize 10 main characters with high accuracy. Future updates 
-                will include more characters like Apu, Comic Book Guy, and Chief Wiggum!
-            </p>
-        </article>
-
-        <article class="news-item">
-            <span class="news-date">Springfield Gazette</span>
-            <h3>🏆 Top 10 Homer Quotes of All Time</h3>
-            <p>
-                "D'oh!" • "Mmm...donuts" • "Why you little...!" • "Woo-hoo!" • 
-                "To alcohol! The cause of, and solution to, all of life's problems." 
-                • "I am so smart! S-M-R-T!" • "Kids, you tried your best and you failed 
-                miserably. The lesson is, never try."
-            </p>
-        </article>
-
-        <article class="news-item">
-            <span class="news-date">Coming Soon</span>
-            <h3>🚀 Future Features</h3>
-            <p>
-                We're working on exciting new features! Soon you'll be able to identify 
-                even more characters, see fun facts about detected characters, and maybe 
-                even generate your own Simpsons-style avatar. Stay tuned, Springfield fans!
-            </p>
-        </article>
-    </main>
+    <article class="news-item">
+        <span class="news-date">Inference</span>
+        <h3>Springfield Vision serves a local CNN</h3>
+        <p>Upload a supported image to receive the model's ranked character scores. Images are processed in memory and are not saved by the Flask route.</p>
+    </article>
+    <article class="news-item">
+        <span class="news-date">Model details</span>
+        <h3>80 × 80 grayscale inputs</h3>
+        <p>The existing Keras weights are retained from the source project. The app checks that the model exposes ten outputs and reports an error if the weights cannot be loaded.</p>
+    </article>
+    <article class="news-item">
+        <span class="news-date">Reproducibility</span>
+        <h3>Metrics are not guessed</h3>
+        <p>The repository clone does not contain a reproducible held-out evaluation report. The project README documents the class-order caveat and makes no accuracy claim.</p>
+    </article>
+</main>
 
     <!-- Footer -->
     <footer class="simpsons-footer">
         <div class="footer-content">
-            <div class="footer-logo">SIMPSON KNOWER</div>
+            <div class="footer-logo">SPRINGFIELD VISION</div>
             <p>Powered by TensorFlow & Deep Learning</p>
             <p class="footer-quote">"I'm not a nerd, Bart. Nerds are smart." - Milhouse</p>
             <div class="footer-links">

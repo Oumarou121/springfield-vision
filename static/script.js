@@ -80,9 +80,9 @@ if (uploadArea && fileInput) {
 
 // ===== FILE HANDLING =====
 function handleFile(file) {
-    // Validate file size (10MB max)
-    if (file.size > 10 * 1024 * 1024) {
-        showError('File size must be less than 10MB');
+    // Validate file size (8MB max)
+    if (file.size > 8 * 1024 * 1024) {
+        showError('File size must be less than 8MB');
         return;
     }
     
