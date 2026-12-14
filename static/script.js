@@ -30,16 +30,16 @@ if (mobileMenuBtn) {
 
 // ===== CHARACTER EMOJIS =====
 const characterEmojis = {
-    'homer_simpson': '👨‍🦲',
-    'bart_simpson': '👦',
-    'marge_simpson': '👩',
-    'lisa_simpson': '👧',
-    'maggie_simpson': '👶',
-    'ned_flanders': '🧔',
-    'charles_montgomery_burns': '👴',
-    'moe_szyslak': '🍺',
-    'krusty_the_clown': '🤡',
-    'principal_skinner': '👨‍🏫'
+    'homer_simpson': '-----',
+    'bart_simpson': '--',
+    'marge_simpson': '--',
+    'lisa_simpson': '--',
+    'maggie_simpson': '--',
+    'ned_flanders': '--',
+    'charles_montgomery_burns': '--',
+    'moe_szyslak': '--',
+    'krusty_the_clown': '--',
+    'principal_skinner': '-----'
 };
 
 // ===== FILE UPLOAD HANDLERS =====
@@ -171,7 +171,7 @@ function displayResults(data) {
     // Character emoji icon
     const characterIcon = document.getElementById('characterIcon');
     if (characterIcon) {
-        characterIcon.textContent = characterEmojis[data.character] || '👤';
+        characterIcon.textContent = characterEmojis[data.character] || '--';
     }
     
     // Confidence
@@ -200,7 +200,7 @@ function displayResults(data) {
         });
     
     sortedPredictions.forEach(([char, conf]) => {
-        const emoji = characterEmojis[char] || '👤';
+        const emoji = characterEmojis[char] || '--';
         const item = document.createElement('div');
         item.className = 'prediction-item';
         item.innerHTML = `
@@ -293,7 +293,7 @@ function formatCharacterName(name) {
 }
 
 // ===== INITIALIZATION =====
-console.log('🍩 Simpson Knower initialized!');
-console.log('🎭 Springfield\'s smartest AI is ready!');
-console.log('📸 Upload an image to identify a character');
+console.log('-- Simpson Knower initialized!');
+console.log('-- Springfield\'s smartest AI is ready!');
+console.log('-- Upload an image to identify a character');
 console.log('D\'oh! - Homer Simpson');
