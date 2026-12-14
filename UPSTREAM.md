@@ -1,5 +1,7 @@
-# Upstream project provenance
+# Source history and attribution
 
-This local copy started from `Oumarou121/SimpsonRecognizer_Open` at commit `0e92a7484684cef7cb557d8304d6cb0db8aa9cfe`.
+This GitHub repository was created independently and is not marked as a fork. Its Git history retains the earlier Simpsons-recognizer source commits by Ahmed and AhmedLaminou, including the original training notebooks, interface, and classifier weights. The history is preserved for provenance; it does not mean the model was trained by Oumarou.
 
-The original notebooks and Keras weights are retained. The local `Springfield Vision` changes focus on a safer Flask inference API, clearer setup notes, a distinct interface label, and explicit disclosure that the stored model has no embedded class-name mapping or reproducible held-out score. Keep upstream attribution and license terms when creating a new public repository.
+Oumarou's later commits (`0fa8236`, `fdf5d7b`) rebrand the app as Springfield Vision and add a safer inference API, setup notes, and explicit disclosure that the H5 file lacks its class-name mapping and a reproducible held-out score.
+
+Keep the original source, dataset, and model attribution and licences. Verify the model's redistribution terms before further distribution; the 49 MB H5 weights are included in this public repository.

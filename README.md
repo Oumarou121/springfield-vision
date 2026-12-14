@@ -46,9 +46,9 @@ The notebooks document experiments based on the [Simpsons Characters Dataset](ht
 
 Project code retains the upstream repository's license. Check the dataset and model terms before redistribution.
 
-## Upstream and attribution
+## Origin, standalone status and attribution
 
-This is a modified local copy of [SimpsonRecognizer_Open](https://github.com/Oumarou121/SimpsonRecognizer_Open). See [UPSTREAM.md](UPSTREAM.md) for the source revision and local changes; retain applicable source and dataset terms.
+This is a newly created standalone GitHub repository, not a GitHub fork. Its Git history retains earlier commits by AhmedLaminou from the original Simpsons recognizer project. Oumarou's commits add the Springfield Vision branding, safer Flask inference handling, and clearer limitations. The existing notebooks and Keras weights were inherited rather than retrained here. See `UPSTREAM.md` for commit-level provenance; retain the applicable code, dataset, and model credits and licences.
 
 ## Maintainer
 
